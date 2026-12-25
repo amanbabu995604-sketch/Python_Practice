@@ -1,0 +1,4 @@
+# express in scientific format
+
+a = float(input())
+print(f"{a:.4e}", end="")
