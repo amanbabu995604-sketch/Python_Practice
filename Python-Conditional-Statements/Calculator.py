@@ -1,0 +1,15 @@
+## Making Calculator
+
+a = int(input())
+b = int(input())
+optr = int(input())
+
+# code here
+if optr == 1:
+    print(a+b, end="")
+elif optr == 2:
+    print(a-b, end="")
+elif optr == 3:
+    print(a*b, end="")
+else:
+    print("Invalid Input", end="")
